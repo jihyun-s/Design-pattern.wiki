@@ -1,4 +1,4 @@
-* Singleton
+* [Singleton](github.com/jihyun-s/Design-pattern/wiki/Design-pattern#Singleton)
 
 
 ***
